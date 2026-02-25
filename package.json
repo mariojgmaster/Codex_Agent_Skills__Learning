@@ -1,0 +1,11 @@
+{
+  "name": "simple-users-api",
+  "version": "1.0.0",
+  "description": "API simples com endpoint de usuarios",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
